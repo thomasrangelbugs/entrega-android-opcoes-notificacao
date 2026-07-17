@@ -1,42 +1,73 @@
-﻿# Android CRUD + Notifications
+# Cadastro de conteúdos com notificações
 
-> App Android academico com SQLite, menu de opcoes e notificacoes automaticas.
+Aplicativo acadêmico Android em Java com cadastro/listagem SQLite, menu de opções e notificação quando o total salvo atinge múltiplos de dez.
 
-## Sobre o projeto
+## Requisitos
 
-Projeto academico Android em Java com cadastro e listagem de conteudos em SQLite. Menu de opcoes no canto superior direito navega entre telas de Listagem e Cadastro. Dispara notificacao do sistema sempre que o total de itens salvos atinge multiplo de 10, com solicitacao de permissao no Android 13+.
+- Android Studio com suporte ao Android Gradle Plugin usado pelo projeto
+- JDK 17
+- SDK Android compile/target 34
+- Emulador Android ou aparelho com depuração USB
 
-## Funcionalidades principais
+## Configuração Android
 
-- Menu de opcoes com navegacao Listagem/Cadastro
-- Persistencia local em SQLite
-- CRUD completo de conteudos
-- Notificacao automatica a cada 10 registros
-- Permissao de notificacao Android 13+
-- Notification Channels e Material Design
+- Linguagem principal: Java
+- SDK: compile/target 34
+- SDK mínimo: API 24
+- Java/JVM: 17
 
-## Tecnologias utilizadas
+## Funcionalidades
 
-- Android Java
-- SQLite
-- Notification Channels
-- Material Design
-- Gradle
+- Cadastro e listagem de conteúdos
+- Persistência SQLite
+- Menu compartilhado
+- Notificação a cada múltiplo de dez
+- Canal de notificação
+- Permissão no Android 13+
 
-## Como executar
+## Estrutura principal
 
-Abra a pasta no Android Studio, sincronize Gradle e execute no emulador.
+- `app/src/main/java/.../ui — Activities`
+- `app/src/main/java/.../db/DatabaseHelper.java — SQLite`
+- `app/src/main/java/.../utils/NotificacaoHelper.java — canal e notificação`
+- `app/src/main/AndroidManifest.xml — componentes/permissões`
 
-## Deploy / Demonstracao
+## Abrir e executar
 
-App Android - gere APK via Android Studio.
+1. No Android Studio, abra a pasta `Thomas_Rangel_Bugs_Entrega_Android_Opcoes_Notificacao`.
+2. Aguarde a sincronização do Gradle.
+3. Selecione um emulador ou aparelho com API 24 ou superior.
+4. Execute a configuração `app`.
 
-## Repositorio
+## Build pelo wrapper no Windows
 
-[github.com/thomasrangelbugs/android-crud-notifications](https://github.com/thomasrangelbugs/android-crud-notifications)
+Na raiz Android indicada acima:
 
-## Autor
+```powershell
+.\gradlew.bat assembleDebug
+```
 
-**Thomas Rangel Bugs**
+O APK de depuração é produzido pela tarefa padrão `assembleDebug` dentro da árvore `app/build/outputs/apk/debug/`.
 
-Desenvolvido para portfolio, estudo e pratica de desenvolvimento web/mobile.
+## Testes
+
+```powershell
+.\gradlew.bat test
+```
+
+Também valide manualmente criação, leitura, edição, exclusão, rotação de tela e persistência após reiniciar o aplicativo.
+
+## Dados e segurança
+
+- Os dados são locais ao dispositivo; desinstalar o aplicativo pode removê-los.
+- Credenciais de demonstração presentes no código não constituem autenticação segura para produção.
+
+## Limitações
+
+- A notificação só é disparada após uma inserção que leve o total a múltiplo de dez.
+- No Android 13+, o usuário pode negar a permissão.
+- O README interno registra que o pacote original pode não conter `gradle-wrapper.jar`; nesse caso sincronize pelo Android Studio.
+
+## Repositório
+
+[redobrai-del/thomas-projetos](https://github.com/redobrai-del/thomas-projetos)
