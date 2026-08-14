@@ -32,6 +32,10 @@ Aplicativo acadêmico Android em Java com cadastro/listagem SQLite, menu de opç
 - `app/src/main/java/.../utils/NotificacaoHelper.java — canal e notificação`
 - `app/src/main/AndroidManifest.xml — componentes/permissões`
 
+## Como usar
+
+No app: cadastre conteúdos, veja a lista e receba notificação quando o total atingir múltiplos de dez. Menu de opções nas telas principais.
+
 ## Abrir e executar
 
 1. No Android Studio, abra a pasta `Thomas_Rangel_Bugs_Entrega_Android_Opcoes_Notificacao`.
