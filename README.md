@@ -1,4 +1,4 @@
-# Cadastro de conteúdos com notificações
+﻿# Cadastro de conteúdos com notificações
 
 Aplicativo acadêmico Android em Java com cadastro/listagem SQLite, menu de opções e notificação quando o total salvo atinge múltiplos de dez.
 
@@ -74,4 +74,8 @@ Também valide manualmente criação, leitura, edição, exclusão, rotação de
 
 ## Repositório
 
-[redobrai-del/thomas-projetos](https://github.com/redobrai-del/thomas-projetos)
+[thomasrangelbugs/android-crud-notifications](https://github.com/thomasrangelbugs/android-crud-notifications)
+
+## Autor
+
+**Thomas Rangel Bugs** — [github.com/thomasrangelbugs](https://github.com/thomasrangelbugs)
